@@ -45,29 +45,35 @@ Il tavolo mostra le tue carte numerate (le posizioni servono per giocare), le CP
 
 ```
 ┌────────────────────────────────────────────────────────────────────┐
-│      CPU 1                                             CPU 2       │
+│                               CPU 2                                │
+│                           ▪▪▪▪▪▪▪▪▪▪▪▪▪                            │
+│                              13 carte                              │
+│                                                                    │
+│      CPU 1                                             CPU 3       │
 │   ▪▪▪▪▪▪▪▪▪▪…            · tavolo vuoto ·           ▪▪▪▪▪▪▪▪▪▪…    │
-│     18 carte            gioca liberamente             18 carte     │
-│                             Giacomo ◀                              │
-│                              18 carte                              │
-│             1:[3♦] 2:[3♠] 3:[5♦] 4:[6♠] 5:[7♣] 6:[7♦]              │
-│           7:[7♥] 8:[8♣] 9:[8♦] 10:[8♠] 11:[10♥] 12:[J♥]            │
-│          13:[K♦] 14:[A♣] 15:[A♥] 16:[A♠] 17:[2♠] 18:[JN]           │
+│     13 carte            gioca liberamente             14 carte     │
+│                                                                    │
+│                                Tu ◀                                │
+│                              14 carte                              │
+│             1:[3♠] 2:[5♦] 3:[5♥] 4:[7♣] 5:[7♥] 6:[8♣]              │
+│            7:[9♣] 8:[9♠] 9:[J♦] 10:[J♥] 11:[Q♣] 12:[Q♥]            │
+│                          13:[K♣] 14:[A♥]                           │
 └────────────────────────────────────────────────────────────────────┘
 
-  Turno: Giacomo   ·   1 4 7 · passa · suggerimento · storia · aiuto · esci
-  › 3 giocatori. Inizia Giacomo. La prima giocata deve includere il 3♠. Digita 'aiuto' per i comandi.
+  Turno: Tu   ·   1 4 7 · passa · suggerimento · storia · aiuto · esci
+  › 4 giocatori. Inizia Tu. La prima giocata deve includere il 3♠. Digita 'aiuto' per i comandi.
 ```
 
-Una sequenza di turni (con il suggerimento e una mossa rifiutata):
+Una sequenza di turni con il suggerimento (le CPU giocano, tu chiedi un consiglio):
 
 ```
-  › CPU 1 gioca tris: 3♣ 3♥ 3♠.
-  Turno: Giacomo   ·   1 4 7 · passa · suggerimento · storia · aiuto · esci
-  › Consiglio: gioca tris — J♣ J♦ J♠ (digita 16 17 18)
-  Turno: Giacomo   ·   1 4 7 · passa · suggerimento · storia · aiuto · esci
-  › Questa combinazione non può battere quella sul tavolo.
-Giacomo> Partita interrotta.
+  › CPU 1 gioca coppia: 3♦ 3♠.
+  Turno: CPU 2   ·   1 4 7 · passa · suggerimento · storia · aiuto · esci
+  › CPU 2 gioca coppia: J♣ J♠.
+  Turno: CPU 3   ·   1 4 7 · passa · suggerimento · storia · aiuto · esci
+  › CPU 3 passa.
+  Turno: Tu   ·   1 4 7 · passa · suggerimento · storia · aiuto · esci
+  › Consiglio: gioca coppia — Q♦ Q♠ (digita 9 10)
 ```
 
 ## Test
