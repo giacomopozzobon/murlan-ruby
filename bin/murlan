@@ -1,0 +1,7 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+
+# Murlan offline: tu contro 1–3 CPU esperte, da terminale.
+require_relative "../lib/murlan"
+
+Murlan::Cli.new.run

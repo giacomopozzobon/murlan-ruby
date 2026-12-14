@@ -1,0 +1,5 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+
+# Esegue tutti i test (Minitest è nella libreria standard, nessuna gemma da installare).
+Dir[File.expand_path("../test/**/*_test.rb", __dir__)].sort.each { |file| require file }
